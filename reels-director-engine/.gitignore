@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+
+dist/*
+!dist/.gitkeep
+
+assets/broll/*
+!assets/broll/.gitkeep
+
+assets/voices/*
+!assets/voices/.gitkeep
