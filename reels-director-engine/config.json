@@ -1,0 +1,40 @@
+{
+  "anthropic": {
+    "apiKey": "env:ANTHROPIC_API_KEY",
+    "model": "claude-opus-4-8"
+  },
+  "elevenlabs": {
+    "apiKey": "env:ELEVENLABS_API_KEY",
+    "voiceId": "21m00Tcm4TlvDq8ikWAM",
+    "modelId": "eleven_multilingual_v2"
+  },
+  "pexels": {
+    "apiKey": "env:PEXELS_API_KEY"
+  },
+  "pixabay": {
+    "apiKey": "env:PIXABAY_API_KEY"
+  },
+  "meta": {
+    "accessToken": "env:META_ACCESS_TOKEN",
+    "igUserId": "env:META_IG_USER_ID",
+    "graphApiVersion": "v21.0"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "paths": {
+    "assets": "./assets",
+    "broll": "./assets/broll",
+    "music": "./assets/music",
+    "voices": "./assets/voices",
+    "dist": "./dist"
+  },
+  "postingWindow": {
+    "hour": 19,
+    "minute": 0,
+    "timezone": "America/Sao_Paulo",
+    "autoSchedule": false
+  }
+}
